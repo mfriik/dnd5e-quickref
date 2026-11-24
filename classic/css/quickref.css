@@ -612,7 +612,7 @@ input:checked+.slider:before {
 }
 
 #site-link-item .item-icon {
-    background-image: url(../../img/castle.png);
+    background-image: url(../../img/vial.png);
 }
 
 /* Container for settings items to enable flex grid layout */
